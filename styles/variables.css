@@ -1,5 +1,12 @@
 :root {
   color-scheme: dark;
+  --page-padding: 10px;
   --page-background-color: #000028;
   --page-background-image: url('../images/cover-image-dark.png');
+  --text-color: #f1b2ce;
+  --accent-color: #ff0070;
+  --label-color: #000028;
+  --title-color: #db00ff;
+  --line-color: #ff0070;
+  --hover-color: #ff007066;
 }
