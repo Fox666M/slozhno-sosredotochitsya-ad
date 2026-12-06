@@ -120,3 +120,53 @@
 .header__description {
   font-weight: 700;
 }
+
+.content {
+  display: grid;
+  gap: 50px;
+  padding: 40px var(--page-padding);
+}
+
+.content__section,
+.content__cards {
+  display: grid;
+  gap: 20px;
+  align-content: start;
+}
+
+.content__title,
+.card__title {
+  font-size: inherit;
+  line-height: inherit;
+}
+
+.content__title {
+  color: var(--line-color);
+}
+
+.card {
+  display: grid;
+  gap: 10px;
+  overflow-wrap: anywhere;
+}
+
+.card__title_regular {
+  font-weight: 400;
+}
+
+.card__link {
+  text-decoration: none;
+  text-shadow: 2px 2px var(--accent-color);
+}
+
+.card__link:hover {
+  text-decoration: underline;
+}
+
+.card__link:focus {
+  outline: none;
+}
+
+.card__link:focus-visible {
+  outline: 1px solid currentColor;
+}
