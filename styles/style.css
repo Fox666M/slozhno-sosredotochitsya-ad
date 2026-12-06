@@ -80,7 +80,7 @@
 
 .header__theme-menu-button {
   border: 0;
-  padding: 0 13px;
+  padding: 2px 13px;
   line-height: 1;
   background: transparent;
   text-transform: lowercase;
@@ -109,7 +109,7 @@
   color: var(--title-color);
   font-size: clamp(7.25rem, 7.0115rem + 1.0178vw, 7.5rem);
   line-height: 0.825;
-  text-shadow: 4px 4px 0 var(--accent-color);
+  text-shadow: 4px 4px 0 var(--heading-shadow, var(--accent-color));
 }
 
 .title-decor {
@@ -236,7 +236,12 @@
     max-inline-size: calc((100% - 40px) / 3);
   }
 
+  .gallery__item {
+    min-block-size: 0;
+  }
+
   .gallery__item_sunset {
+    aspect-ratio: 5 / 2;
     grid-area: 1 / 1 / 2 / 3;
   }
 
@@ -249,10 +254,12 @@
   }
 
   .gallery__item_books {
+    aspect-ratio: 1;
     grid-area: 2 / 2 / 3 / 3;
   }
 
   .gallery__item_street {
+    aspect-ratio: 3 / 2;
     grid-area: 3 / 2 / 4 / 4;
   }
 }
