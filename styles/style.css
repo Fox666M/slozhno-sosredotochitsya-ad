@@ -170,3 +170,26 @@
 .card__link:focus-visible {
   outline: 1px solid currentColor;
 }
+
+.gallery,
+.gallery__list {
+  display: grid;
+  gap: var(--page-padding);
+}
+
+.gallery__image {
+  display: block;
+  inline-size: 100%;
+  block-size: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+.footer {
+  place-items: center;
+}
+
+.footer__title {
+  font-weight: 700;
+  text-shadow: 2px 2px var(--accent-color);
+}
